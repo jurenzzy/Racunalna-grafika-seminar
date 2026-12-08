@@ -1,0 +1,10 @@
+par,podrucje,PSNR_dB,SSIM,delta_Y_posto,napomena
+nba001,cijela_slika,34.0,0.968,-0.44,
+nba001,lik,28.53,0.906,-1.82,
+nba001,okolis,49.48,0.993,-0.06,
+nba002,cijela_slika,34.3,0.975,-0.45,
+nba002,lik,27.77,0.911,-1.72,
+nba002,okolis,48.55,0.992,-0.11,
+nba003,cijela_slika,33.07,0.952,-0.63,
+nba003,lik,30.25,0.94,-1.4,
+nba003,okolis,44.62,0.968,-0.14,
