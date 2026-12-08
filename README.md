@@ -18,7 +18,7 @@ DLSS-om 5, i pokazuje koliko se i gdje slika promijenila.
 | `demo_sinteticki_par.py` | umjetni par slika za provjeru alata (nije DLSS 5) |
 | `requirements.txt` | potrebne Python knjižnice |
 | `rezultati/javni_nba2k27/` | metrike za tri službena para iz igre NBA 2K27 i označena područja |
-| `upute_za_snimanje.md` | kako su snimljeni vlastiti parovi u igri War Thunder |
+| `upute_za_snimanje.md` | kako su snimljeni vlastiti parovi u igri Hogwarts Legacy |
 | `primjer/demo_karte.png` | rezultat alata na umjetnom paru |
 
 Izvorne slike iz NBA 2K27 nisu uključene jer pripadaju NVIDIA-i. Preuzete su iz
