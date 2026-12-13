@@ -1,0 +1,14 @@
+par,podrucje,PSNR_dB,SSIM,delta_Y_posto,napomena
+hl02,cijela_slika,18.81,0.628,-0.78,poravnano (99 točaka)
+hl02,okolis,31.69,0.848,0.66,poravnano (75 točaka)
+hl03,cijela_slika,33.37,0.938,-0.01,poravnano (1545 točaka)
+hl03,lik,29.28,0.896,0.79,poravnano (135 točaka)
+hl03,okolis,37.93,0.972,-0.22,poravnano (660 točaka)
+hl04,cijela_slika,24.24,0.787,-0.06,poravnano (1043 točaka)
+hl04,okolis,36.1,0.956,0.85,poravnano (411 točaka)
+hl05,cijela_slika,23.46,0.511,-0.2,poravnano (417 točaka)
+hl05,lik,21.72,0.476,-1.54,poravnano (21 točaka)
+hl05,zelenilo,21.09,0.312,-0.99,poravnano (49 točaka)
+hl05,zgrada,29.75,0.828,-0.52,poravnano (57 točaka)
+hl07,cijela_slika,15.86,0.658,4.67,poravnano (1395 točaka)
+hl07,odraz,15.41,0.279,-0.54,poravnano prema cijeloj slici
