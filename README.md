@@ -18,6 +18,7 @@ DLSS-om 5, i pokazuje koliko se i gdje slika promijenila.
 | `demo_sinteticki_par.py` | umjetni par slika za provjeru alata (nije DLSS 5) |
 | `requirements.txt` | potrebne Python knjižnice |
 | `rezultati/javni_nba2k27/` | metrike za tri službena para iz igre NBA 2K27 i označena područja |
+| `rezultati/hogwarts_legacy/` | metrike za vlastite snimke iz igre Hogwarts Legacy (nakon poravnanja) i označena područja |
 | `upute_za_snimanje.md` | kako su snimljeni vlastiti parovi u igri Hogwarts Legacy |
 | `primjer/demo_karte.png` | rezultat alata na umjetnom paru |
 
@@ -39,6 +40,9 @@ python usporedi.py par --off 01_off.png --on 01_on.png --izlaz rezultati/ --podr
 # svi parovi u mapi (ime_off.png, ime_on.png, po želji ime_off2.png i podrucja.csv)
 python usporedi.py mapa --ulaz parovi/ --izlaz rezultati/
 
+# ako se kamera između snimki pomaknula: druga slika se poravnava prema prvoj
+python usporedi.py mapa --ulaz parovi/ --izlaz rezultati/ --poravnaj
+
 # umjetni par za provjeru alata
 python demo_sinteticki_par.py --izlaz demo/
 ```
@@ -55,3 +59,9 @@ Za svaki par sprema tablicu (CSV) i sliku s kartom razlike i kartom SSIM-a. Prij
 mjerenja provjerava jesu li slike poravnate, odnosno nije li se kamera pomaknula.
 Kontrolni par (`ime_off.png` i `ime_off2.png`, obje bez DLSS-a 5) pokazuje koliko se
 slike razlikuju i bez DLSS-a 5.
+
+Ako se kamera između snimki pomaknula (npr. kad se DLSS 5 uključuje kroz izbornik
+igre), opcija `--poravnaj` drugu sliku poravnava prema prvoj: na objema slikama traži
+iste točke i drugu sliku transformira tako da se poklope. Svako područje poravnava se
+posebno. Područje nazvano `sucelje` (npr. HUD igre ili brojač FPS-a) izostavlja se iz
+svih mjerenja. Pomaknuti likovi, lišće i voda i nakon poravnanja ostaju kao razlika.
